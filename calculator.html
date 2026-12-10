@@ -1,0 +1,26 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content=width=device-width><title>Drought History calculator</title><main><h1>Drought History</h1><section><h2>Try a measurement</h2><p>One complete randomised block per row. Enter dry shoot mass (g) for each arm or equal-weight arm means when replicated within block. Zero is measured death under the specified yield endpoint. Missing is unknown. The starting values are synthetic. Calculations run on this device.</p><form id="measurement-form"><label>Never stressed (g)<input type="number" step="any" required value="12"></label><label>Early stress only (g)<input type="number" step="any" required value="11"></label><label>Late stress only (g)<input type="number" step="any" required value="7"></label><label>Both exposures (g)<input type="number" step="any" required value="9"></label><button type="submit">Calculate</button><output aria-live="polite"></output></form></section><script>function requireValue(valid) {
+  if (!valid) throw new Error("Check input ranges, counts and units.");
+}
+function calculate(values) {
+    requireValue(values.every(Number.isFinite));
+    const [never, early, late, both] = values;
+    requireValue(values.every(x => x >= 0));
+    const earlyEffect = early - never;
+    const laterBenefit = both - late;
+    return [laterBenefit - earlyEffect, earlyEffect, laterBenefit];
+}
+const form = document.querySelector("#measurement-form");
+const output = form.querySelector("output");
+function update() {
+  try {
+    const values = Array.from(form.querySelectorAll("input"), input => input.valueAsNumber);
+    const result = calculate(values);
+    requireValue(result.every(Number.isFinite));
+    output.textContent = result.map((n, i) => ["Interaction (g)", "Early-only effect (g)", "Benefit during late stress (g)"][i] + " = " + Number(n.toPrecision(6))).join("\n");
+  } catch (error) {
+    output.textContent = error.message;
+  }
+}
+form.addEventListener("submit", event => { event.preventDefault(); update(); });
+form.addEventListener("input", () => { output.textContent = "Calculate to update the result."; });
+update();</script></main></html>

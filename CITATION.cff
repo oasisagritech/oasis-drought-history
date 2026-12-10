@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the version you used."
+title: "Drought History — Oasis Agritech plant research kit"
+type: software
+authors:
+  - name: "Oasis Agritech"
+repository-code: "https://github.com/oasisagritech/oasis-drought-history"
+url: "https://oasisagritech.org/products/drought-history/"
+license: MIT
