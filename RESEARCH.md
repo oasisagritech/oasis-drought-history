@@ -8,17 +8,17 @@ A plant’s response to a second stress can depend on its exposure history. Reco
 
   Repeated dehydration altered transcriptional responses in Arabidopsis. A biomass trial cannot identify the molecular mechanism underlying a history effect. [Source](https://doi.org/10.1038/ncomms1732)
 
-- **Improved tolerance to drought stress after anthesis due to priming before anthesis in wheat (2014), JXB.** 
+- **Improved tolerance to drought stress after anthesis due to priming before anthesis in wheat (Triticum aestivum L.) var. Vinjett.** Wang, Vignjevic, Jiang, Jacobsen, Wollenweber · Journal of Experimental Botany · 2014
 
-  A study of the wheat cultivar Vinjett tested priming before flowering and later drought. Developmental stage and cultivar constrain transfer to a local seedling trial. [Source](https://academic.oup.com/jxb/article/65/22/6441/2884946)
+  A study of the wheat cultivar Vinjett tested priming before flowering and later drought. Developmental stage and cultivar constrain transfer to a local seedling trial. [Source](https://doi.org/10.1093/jxb/eru362)
 
 - **Drought stress memory in a germplasm of synthetic and common wheat: antioxidant system, physiological and morphological consequences.** Amini A, Majidi MM, Mokhtari N, Ghanavati M · Sci Rep · 2023
 
   Field experiments used distinct wheat materials and drought stages. Genotype and season belong in the validation plan. [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC10220003/)
 
-- **Rethinking drought memory in crops, Plant Science.** 
+- **Rethinking drought memory in crops: A call for improved experimental design.** Vannay, Otegui, Capella, Chan · Plant Science · 2026
 
-  A methodological critique relevant to the four-arm design, matching later stress and quantifying the cost of priming. [Source](https://www.sciencedirect.com/science/article/pii/S0168945225005473)
+  A methodological critique relevant to the four-arm design, matching later stress and quantifying the cost of priming. [Source](https://doi.org/10.1016/j.plantsci.2025.112929)
 
 - **Stress Memory and the Inevitable Effects of Drought: A Physiological Perspective.** Fleta-Soriano, Munné-Bosch · Frontiers in Plant Science · 2016
 
@@ -28,7 +28,7 @@ A plant’s response to a second stress can depend on its exposure history. Reco
 
   A conceptual review that distinguishes priming, triggering and memory. Define recovery and the second exposure before testing. [Source](https://doi.org/10.1111/brv.12215)
 
-- **Stress priming, memory, and signalling in plants.** Hilker, Schmülling · Plant, Cell &amp; Environment · 2019
+- **Stress priming, memory, and signalling in plants.** Hilker, Schmülling · Plant, Cell & Environment · 2019
 
   A review covering persistence and mechanisms. A single positive end-of-trial contrast cannot show how long the effect lasts. [Source](https://doi.org/10.1111/pce.13526)
 
