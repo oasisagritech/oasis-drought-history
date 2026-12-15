@@ -1,6 +1,6 @@
 # Drought History
 
-**Software prototype (TRL 3)** · Blocked treatment analysis. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
+**Concept (TRL 2)** · Blocked treatment analysis: software checked on synthetic data only ([checks and limits](SOFTWARE-EVIDENCE.md)). No physical build, real data or field trial yet.
 
 A balance, labelled pots and an offline treatment record follow the same plants through drying, rewatering and a later challenge. The kit compares four treatment histories and keeps the cost of the first dry spell visible.
 
@@ -8,7 +8,7 @@ A balance, labelled pots and an offline treatment record follow the same plants 
 
 ## Current evidence
 
-Research instrument with an offline analysis tool tested on synthetic records. Hardware calibration, plant observations and independent field trials are pending. The fixture values demonstrate the calculations.
+Research instrument concept with an offline analysis tool tested on synthetic records. Hardware calibration, plant observations and independent field trials are pending. The fixture values demonstrate the calculations.
 
 ## Assemble the first bench
 
