@@ -1,12 +1,14 @@
 # Drought History
 
+**Software prototype (TRL 3)** · Blocked treatment analysis. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
+
 A balance, labelled pots and an offline treatment record follow the same plants through drying, rewatering and a later challenge. The kit compares four treatment histories and keeps the cost of the first dry spell visible.
 
 **Does an early dry spell change how wheat performs during a later one, and what does the early spell cost?** [Product page](https://oasisagritech.org/products/drought-history/) · [Study page](https://oasisagritech.org/studies/plant-senses/drought-history/) · [Research programme](https://oasisagritech.org/studies/plant-senses/)
 
 ## Current evidence
 
-Research instrument concept with an offline analysis tool tested on synthetic records. Hardware calibration, plant observations and independent field trials are pending. The fixture values demonstrate the calculations.
+Research instrument with an offline analysis tool tested on synthetic records. Hardware calibration, plant observations and independent field trials are pending. The fixture values demonstrate the calculations.
 
 ## Assemble the first bench
 
@@ -43,7 +45,7 @@ Biomass differences alone cannot verify an epigenetic mechanism, inheritance or 
 
 ## Cite
 
-Haddad H. (2026). Drought History v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25072117
+Haddad H. (2026). Drought History v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25072117
 
 This DOI always resolves to the latest archived version.
 

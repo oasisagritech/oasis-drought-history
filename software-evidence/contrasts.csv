@@ -1,0 +1,4 @@
+contrast,blocks,estimate,bootstrap_low_95,bootstrap_high_95
+interaction,8,0,0,0
+early_only_minus_never,8,1.225,1.14375,1.30625
+both_minus_late,8,1.225,1.14375,1.30625
