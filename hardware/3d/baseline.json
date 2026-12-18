@@ -1,0 +1,22 @@
+{
+  "weigh-cradle": {
+    "volume": 33448.7,
+    "bed_area": 5564.3,
+    "overhang": 0.0,
+    "size": [
+      91.0,
+      91.0,
+      10.0
+    ]
+  },
+  "label-stake": {
+    "volume": 1885.9,
+    "bed_area": 1060.5,
+    "overhang": 0.0,
+    "size": [
+      34.0,
+      88.0,
+      2.0
+    ]
+  }
+}
