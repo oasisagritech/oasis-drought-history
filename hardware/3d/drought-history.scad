@@ -30,9 +30,9 @@ module label_stake() {
   }
 }
 
-if (part == "weigh-cradle") weigh_cradle();
-if (part == "label-stake") label_stake();
-if (part == "all") {
+mat_scale() if (part == "weigh-cradle") weigh_cradle();
+mat_scale() if (part == "label-stake") label_stake();
+mat_scale() if (part == "all") {
   translate([50, 50, 0]) weigh_cradle();
   translate([120, 70, 0]) label_stake();
 }
