@@ -45,7 +45,7 @@ Biomass differences alone cannot verify an epigenetic mechanism, inheritance or 
 
 ## Cite
 
-Haddad H. (2026). Drought History v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25072117
+Haddad H. (2026). Drought History v0.3.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25072117
 
 This DOI always resolves to the latest archived version.
 
